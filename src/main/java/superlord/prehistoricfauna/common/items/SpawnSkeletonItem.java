@@ -225,7 +225,7 @@ public class SpawnSkeletonItem extends Item {
 			tooltip.add(Component.translatable("tooltip.prehistoricfauna.yixian").withStyle(ChatFormatting.GRAY));
 			tooltip.add(Component.translatable("tooltip.prehistoricfauna.cretaceous").withStyle(ChatFormatting.DARK_GRAY));
 		}
-		if (stack.getItem() == PFItems.CHUANDONGOCOELURUS_SKULL.get() || stack.getItem() == PFItems.CHUANDONGOCOELURUS_SKELETON.get() || stack.getItem() == PFItems.YANGCHUANOSAURUS_SKULL.get() || stack.getItem() == PFItems.YANGCHUANOSAURUS_SKELETON.get()){
+		if (stack.getItem() == PFItems.CHUANDONGOCOELURUS_SKULL.get() || stack.getItem() == PFItems.CHUANDONGOCOELURUS_SKELETON.get() || stack.getItem() == PFItems.YANGCHUANOSAURUS_SKULL.get() || stack.getItem() == PFItems.YANGCHUANOSAURUS_SKELETON.get() || stack.getItem() == PFItems.SHUNOSAURUS_SKULL.get() || stack.getItem() == PFItems.SHUNOSAURUS_SKELETON.get() || stack.getItem() == PFItems.GIGANTSPINOSAURUS_SKULL.get() || stack.getItem() == PFItems.GIGANTSPINOSAURUS_SKELETON.get()){
 			tooltip.add(Component.translatable("tooltip.prehistoricfauna.shaximiao").withStyle(ChatFormatting.GRAY));
 			tooltip.add(Component.translatable("tooltip.prehistoricfauna.jurassic").withStyle(ChatFormatting.DARK_GRAY));
 		}

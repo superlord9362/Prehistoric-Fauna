@@ -86,7 +86,7 @@ public class Aboilus extends Animal {
 	public void playAmbientSound() {
 		SoundEvent soundevent = this.getAmbientSound();
 		if (soundevent != null) {
-			this.playSound(soundevent, this.getSoundVolume() * 5, this.getVoicePitch());
+			this.playSound(soundevent, this.getSoundVolume() * 2, this.getVoicePitch());
 		}
 	}
 
